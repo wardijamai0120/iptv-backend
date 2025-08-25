@@ -1,0 +1,18 @@
+{
+  "matches": [
+    {
+      "id": "match1",
+      "league": "Premier League",
+      "teams": "Manchester United vs Chelsea",
+      "time": "2025-08-25T18:00:00Z",
+      "channels": ["bein1", "bein2"]
+    },
+    {
+      "id": "match2",
+      "league": "La Liga",
+      "teams": "Real Madrid vs Barcelona",
+      "time": "2025-08-26T20:00:00Z",
+      "channels": ["bein1"]
+    }
+  ]
+}
