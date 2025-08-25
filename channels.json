@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "name": "Sports",
+      "channels": [
+        {
+          "id": "bein1",
+          "name": "BeIN Sports 1",
+          "logo": "https://i.imgur.com/abc123.png",
+          "links": [
+            "http://server1.com/bein1.m3u8",
+            "http://server2.com/bein1.m3u8"
+          ]
+        },
+        {
+          "id": "bein2",
+          "name": "BeIN Sports 2",
+          "logo": "https://i.imgur.com/def456.png",
+          "links": [
+            "http://server1.com/bein2.m3u8"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Entertainment",
+      "channels": [
+        {
+          "id": "mbc1",
+          "name": "MBC 1",
+          "logo": "https://i.imgur.com/ghi789.png",
+          "links": [
+            "http://server1.com/mbc1.m3u8"
+          ]
+        }
+      ]
+    }
+  ]
+}
